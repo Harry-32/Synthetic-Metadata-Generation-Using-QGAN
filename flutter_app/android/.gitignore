@@ -1,0 +1,24 @@
+# --- Python Virtual Environments (The Heavy Stuff) ---
+.venv/
+backend/venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# --- Flutter (Frontend) Build Files ---
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.pub-cache/
+.packages
+
+# --- IDE Settings (Optional but Recommended) ---
+.vscode/
+.idea/
+
+# --- Large Datasets (Optional) ---
+# Un-comment the next line if you don't want to upload the dataset
+# *.txt
+# *.csv
